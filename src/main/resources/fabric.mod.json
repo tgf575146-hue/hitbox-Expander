@@ -3,6 +3,7 @@
   "id": "hitboxexpander",
   "version": "${version}",
   "name": "Hitbox Expander",
+  "icon": "icon.png",
   "environment": "client",
   "entrypoints": {
     "client": ["hb.HbClient"]
