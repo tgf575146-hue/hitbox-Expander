@@ -3,6 +3,8 @@
   "id": "hitboxexpander",
   "version": "${version}",
   "name": "Hitbox Expander",
+  "description": "Hitbox glitch fix.",
+  "authors": ["Mr Boouss"],
   "icon": "icon.png",
   "environment": "client",
   "entrypoints": {
